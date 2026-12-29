@@ -382,3 +382,6 @@ img { display: block; max-width: 100%; }
   .about__img { min-height: 280px; }
   .menu-overlay__footer { flex-direction: column; gap: 0.5rem; bottom: 2rem; }
 }
+
+/* celular: cada sección ocupa una pantalla */
+@media (max-width:760px){ main > section{ min-height:100svh; } }
